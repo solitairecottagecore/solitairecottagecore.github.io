@@ -1,1 +1,1 @@
-# solitairecottagecore.github.io
+# Solitaire Cottagecore
