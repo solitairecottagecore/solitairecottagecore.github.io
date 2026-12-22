@@ -1,0 +1,1 @@
+# solitairecottagecore.github.io
